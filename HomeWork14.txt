@@ -1,2 +1,0 @@
-Зробити вхід через Google на сайті Django 
-та React App Vite
